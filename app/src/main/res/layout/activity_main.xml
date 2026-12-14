@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101116">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ISLAND 3.0"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="26dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Уведомления в стиле Dynamic Island"
+            android:textColor="#A9A9B2"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#24252B"
+            android:padding="15dp"
+            android:textColor="#FFFFFF"
+            android:text="Проверка разрешений..." />
+
+        <Button
+            android:id="@+id/overlayPermissionButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Разрешить поверх приложений" />
+
+        <Button
+            android:id="@+id/notificationPermissionButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Разрешить доступ к уведомлениям" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="18dp">
+
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="▶ СТАРТ" />
+
+            <Button
+                android:id="@+id/stopButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="■ STOP" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/hideButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Скрыть островок"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/previewButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Предпросмотр уведомления"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="РЕЖИМ УВЕДОМЛЕНИЙ"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="26dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/modeIslandButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Островок" />
+
+            <Button
+                android:id="@+id/modeCardButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Окно" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ширина островка"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="18dp" />
+        <SeekBar
+            android:id="@+id/widthSeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="140" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Высота островка"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp" />
+        <SeekBar
+            android:id="@+id/heightSeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="76" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Время показа (секунды)"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp" />
+        <SeekBar
+            android:id="@+id/durationSeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="18" />
+
+        <Switch
+            android:id="@+id/animationSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Плавные анимации"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="14dp"
+            android:checked="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Долгое нажатие и перетаскивание — переместить островок. Двойное нажатие — скрыть. Настройки меняются в этом приложении."
+            android:textColor="#A9A9B2"
+            android:textSize="12sp"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="28dp" />
+    </LinearLayout>
+</ScrollView>

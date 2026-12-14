@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Island</string>
+    <string name="notification_access">Island — доступ к уведомлениям</string>
+</resources>
