@@ -20,7 +20,7 @@ class NotifListener : NotificationListenerService() {
             )?.lastOrNull()
         } catch (_: Exception) { null }
 
-        val sender = messaging?.sender?.name?.toString()
+        val sender = messaging?.sender?.toString()
             ?: extras.getCharSequence(Notification.EXTRA_TITLE)?.toString().orEmpty()
 
         val conversation = extras.getCharSequence(Notification.EXTRA_CONVERSATION_TITLE)?.toString()
